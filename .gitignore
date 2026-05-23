@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Environments
+.venv/
+venv/
+.env
+.env.*
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Large/private data
+data/raw/*.csv
+!data/raw/.gitkeep
+
+# Generated model artifacts
+outputs/models/*.keras
+outputs/models/*.h5
+outputs/models/*.pkl
+outputs/models/*.joblib
+
+# OS/editor
+.DS_Store
+.vscode/
+.idea/
